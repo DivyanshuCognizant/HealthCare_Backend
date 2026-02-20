@@ -8,6 +8,7 @@ public class HealthCareManagementApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(HealthCareManagementApplication.class, args);
+        System.out.println("Server Started on port 8081");
 	}
 
 }
